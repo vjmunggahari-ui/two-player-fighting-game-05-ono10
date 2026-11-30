@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EMBER FIST v5 — two-player fighting game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1030; }
+  body { display: flex; flex-direction: column; align-items: center; font-family: Arial, sans-serif; color: #fff; }
+  canvas { width: 1280px; height: 480px; image-rendering: auto; background: #0b1030; }
+  .help { max-width: 1280px; padding: 10px 16px; font-size: 13px; line-height: 1.6; color: rgba(255,255,255,0.75); }
+  .help b { color: #ffd76a; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="480"></canvas>
+<div class="help">
+  <b>EMBER FIST v5</b> — three fighters (KAIRO rushdown · SENKA zoner · ROKU grappler), best-of-3 rounds, Training Dummy lab (H: hitboxes), two stages (Neon Rooftop · Ember Forge), procedural music.<br>
+  <b>P1:</b> A/D move · W jump · F jab · G sweep · H launcher · T special (fireball / grab / charge) &nbsp;|&nbsp;
+  <b>P2:</b> ←/→ move · ↑ jump · K jab · L sweep · , launcher · P special &nbsp;|&nbsp;
+  <b>1</b> 1P vs CPU · <b>2</b> 2P local · <b>3</b> Training · <b>0</b> CPU demo · <b>S</b> stage · <b>M</b> mute · <b>Enter</b> rematch · <b>Esc</b> title.<br>
+  Meter builds on hits (+6), blocks (+2) and time (+1/90f). At 100 the fighter ignites <b>Ember</b>: +50% damage, free fireballs, 8 seconds. ROKU's grab is unblockable; his charge has armour.
+</div>
+<script type="module" src="./js/boot.js"></script>
+</body>
+</html>
